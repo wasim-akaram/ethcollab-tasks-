@@ -53,3 +53,17 @@ It's a small but impactful public good: lowers onboarding friction, showcases re
    ```bash
    git clone https://github.com/YOUR_USERNAME/ethcollab-tasks.git
    cd ethcollab-tasks
+   ```   
+2. Install dependencies:  
+   ```bash    
+   pnpm install   # or yarn / npm  
+   ```  
+3. Run locally  
+   ```bash  
+   pnpm dev  
+   ```   
+4. Deploy contract (testnet first): See /contracts/README.md for deployment script.  
+
+
+
+
