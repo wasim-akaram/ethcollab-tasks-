@@ -64,6 +64,27 @@ It's a small but impactful public good: lowers onboarding friction, showcases re
    ```   
 4. Deploy contract (testnet first): See /contracts/README.md for deployment script.  
 
+Full setup guide coming in docs/ folder soon.   
+## Roadmap (Grant Milestones)    
+Month 1: Core contract + basic frontend MVP (workspaces + tasks)  
+Month 2: Passkey integration, paymaster sponsorship, social recovery  
+Month 3: Polish, docs, tutorial ("Build collaborative dApps with Pectra AA"), live demo  
+Month 4: Security review, blog/demo video, community feedback  
+
+## ContributingContributions welcome! Open issues/PRs for:UI improvements  
+Additional AA features (e.g., ZK-private tasks)  
+More L2 support  
+Documentation  
+
+This is MIT-licensed – fork, build on it, make it yours.LicenseMIT   
+## License  
+– see LICENSE (./LICENSE) for details.  
+## Acknowledgments  
+Built to demonstrate Ethereum's Pectra upgrade features as part of an Ethereum Foundation ESP Wishlist proposal.  
+Special thanks to the Ethereum community for the upgrades and tooling that made this possible.  
+
+
+
 
 
 
